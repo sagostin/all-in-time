@@ -1,0 +1,242 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Schedule Generator//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Training & Languages
+X-WR-TIMEZONE:America/Vancouver
+BEGIN:VEVENT
+UID:072dcab3-ee7b-4765-b1b2-44d8c75c8a96
+DTSTAMP:20260203T113905
+DTSTART:20260204T063000
+DTEND:20260204T070000
+SUMMARY:🏋️ Movement Flow
+DESCRIPTION:Tai Chi-inspired flowing movement practice\n\n--- FOCUS ---\nWARM-UP (5 min):\n• Standing meditation - feet shoulder width\, breathe into belly\n• Joint circles: ankles\, knees\, hips\, spine\, shoulders\, neck\n\nMAIN FLOW (15-20 min):\n• Cat-Cow waves: 10 slow cycles\n• Deep squat hold: 2-3 min accumulated\n• Hip openers: 90/90 position\, 30 sec each side\n• Thoracic rotations: 8 each side\n\nCOOL-DOWN:\n• Shake out limbs\n• 5 deep breaths\n\nFOCUS: Move slowly. Breath leads movement. Quality over speed.
+CATEGORIES:Training,Physical
+END:VEVENT
+BEGIN:VEVENT
+UID:b0753115-a1e2-491f-8425-b9bccea90f3a
+DTSTAMP:20260203T113905
+DTSTART:20260204T170000
+DTEND:20260204T173000
+SUMMARY:🇷🇺 Commute: Russian Podcast
+DESCRIPTION:Russian audio input during commute\n\n--- FOCUS ---\nPODCAST OPTIONS:\n• Russian Made Easy (beginner - start here)\n• Russian Progress (intermediate\, transcripts)\n• Slow Russian (clear speech)\n• Russian with Max (all levels)\n\nLISTENING APPROACH:\n• Don't stress about understanding everything\n• Let it wash over you\n• Notice patterns recurring\n\nTHIS IS PASSIVE INPUT. Relax and absorb.
+CATEGORIES:Languages,Russian
+END:VEVENT
+BEGIN:VEVENT
+UID:593af6a8-beb5-443a-9928-2155b78e36fa
+DTSTAMP:20260203T113905
+DTSTART:20260204T193000
+DTEND:20260204T201500
+SUMMARY:🇨🇳 Mandarin Study
+DESCRIPTION:Active Mandarin practice session\n\n--- FOCUS ---\nSESSION STRUCTURE:\n\n1. ANKI REVIEWS (10-15 min)\n   • Clear all due cards first\n   • Be honest with difficulty ratings\n\n2. NEW MATERIAL (15-20 min) - rotate:\n   • HelloChinese lesson\, OR\n   • Du Chinese reading\, OR\n   • Character practice (Skritter/Heisig method)\n\n3. LISTENING/READING (10 min)\n   • Comprehensible input at your level\n   • Don't stress about understanding everything\n\nRESOURCES:\n• HelloChinese (beginner lessons)\n• Du Chinese (graded reading)\n• Mandarin Companion (graded readers)\n• Chinese Grammar Wiki (reference)\n\nFOCUS: Tones first. Characters come with exposure. Trust the process.
+CATEGORIES:Languages,Mandarin
+END:VEVENT
+BEGIN:VEVENT
+UID:c28739d8-3f0d-474d-b2fc-97792005f54e
+DTSTAMP:20260203T113905
+DTSTART:20260204T202000
+DTEND:20260204T204000
+SUMMARY:🇷🇺 Russian Study
+DESCRIPTION:Active Russian practice session\n\n--- FOCUS ---\nSESSION STRUCTURE:\n\n1. ANKI REVIEWS (10 min)\n   • Clear all due cards\n   • Focus on case endings\n\n2. GRAMMAR FOCUS (10-15 min) - rotate:\n   • Cases: Nominative → Accusative → Genitive → Dative → Instrumental → Prepositional\n   • Verb aspect: imperfective vs perfective\n   • Verbs of motion (later)\n\n3. COMPREHENSIBLE INPUT (10 min)\n   • Comprehensible Russian (YouTube)\n   • Russian with Max\n   • Podcast at your level\n\nRESOURCES:\n• Russian Made Easy (podcast - start here)\n• Comprehensible Russian (YouTube)\n• Russian Grammar Wiki\n\nFOCUS: Cases come through exposure\, not drilling. Input > memorization.
+CATEGORIES:Languages,Russian
+END:VEVENT
+BEGIN:VEVENT
+UID:de008342-1499-416e-bebc-031e8b95be73
+DTSTAMP:20260203T113905
+DTSTART:20260205T063000
+DTEND:20260205T071500
+SUMMARY:🏋️ Strength B
+DESCRIPTION:Upper body + core integration\n\n--- FOCUS ---\nWARM-UP:\n• Arm circles\, cat-cow\, thread the needle (5 min)\n\nMAIN WORK:\n1. Push-ups: 3x max (good form)\n2. Inverted Rows: 3x10-12\n3. Overhead Press: 3x10 (KB or DB)\n4. Bear Crawl: 3x20 steps\n5. Dead Bug: 3x8 each side\, slow\n\nREST: 90 sec between sets\n\nCOOL-DOWN:\n• Doorway chest stretch\n• Child's pose with lat stretch\n\nFOCUS: Core bracing on all movements. Push-up quality matters.
+CATEGORIES:Training,Physical
+END:VEVENT
+BEGIN:VEVENT
+UID:345c9f48-6939-4d5d-96c5-b1509157edb1
+DTSTAMP:20260203T113905
+DTSTART:20260205T170000
+DTEND:20260205T173000
+SUMMARY:🇨🇳 Commute: Mandarin Podcast
+DESCRIPTION:Mandarin audio input during commute\n\n--- FOCUS ---\nPODCAST OPTIONS:\n• Mandarin Corner (CI\, multiple levels)\n• ChinesePod (structured lessons)\n• Talk To Me In Chinese\n• Popup Chinese\n\nLISTENING APPROACH:\n• Follow along mentally\n• Notice tone patterns\n• Vocabulary will start clicking over time\n\nTHIS IS INPUT TIME. Cumulative\, powerful\, free.
+CATEGORIES:Languages,Mandarin
+END:VEVENT
+BEGIN:VEVENT
+UID:5e4e6738-2e65-4d23-ab93-2bc98acff49a
+DTSTAMP:20260203T113905
+DTSTART:20260205T193000
+DTEND:20260205T200000
+SUMMARY:🇨🇳 Mandarin Study
+DESCRIPTION:Active Mandarin practice session\n\n--- FOCUS ---\nSESSION STRUCTURE:\n\n1. ANKI REVIEWS (10-15 min)\n   • Clear all due cards first\n   • Be honest with difficulty ratings\n\n2. NEW MATERIAL (15-20 min) - rotate:\n   • HelloChinese lesson\, OR\n   • Du Chinese reading\, OR\n   • Character practice (Skritter/Heisig method)\n\n3. LISTENING/READING (10 min)\n   • Comprehensible input at your level\n   • Don't stress about understanding everything\n\nRESOURCES:\n• HelloChinese (beginner lessons)\n• Du Chinese (graded reading)\n• Mandarin Companion (graded readers)\n• Chinese Grammar Wiki (reference)\n\nFOCUS: Tones first. Characters come with exposure. Trust the process.
+CATEGORIES:Languages,Mandarin
+END:VEVENT
+BEGIN:VEVENT
+UID:8ba0ac18-fffd-4279-9121-3198767578da
+DTSTAMP:20260203T113905
+DTSTART:20260205T200500
+DTEND:20260205T203000
+SUMMARY:🇷🇺 Russian Study
+DESCRIPTION:Active Russian practice session\n\n--- FOCUS ---\nSESSION STRUCTURE:\n\n1. ANKI REVIEWS (10 min)\n   • Clear all due cards\n   • Focus on case endings\n\n2. GRAMMAR FOCUS (10-15 min) - rotate:\n   • Cases: Nominative → Accusative → Genitive → Dative → Instrumental → Prepositional\n   • Verb aspect: imperfective vs perfective\n   • Verbs of motion (later)\n\n3. COMPREHENSIBLE INPUT (10 min)\n   • Comprehensible Russian (YouTube)\n   • Russian with Max\n   • Podcast at your level\n\nRESOURCES:\n• Russian Made Easy (podcast - start here)\n• Comprehensible Russian (YouTube)\n• Russian Grammar Wiki\n\nFOCUS: Cases come through exposure\, not drilling. Input > memorization.
+CATEGORIES:Languages,Russian
+END:VEVENT
+BEGIN:VEVENT
+UID:3a2d4fb1-0a18-4024-a26c-87690c9a4ccf
+DTSTAMP:20260203T113905
+DTSTART:20260206T063000
+DTEND:20260206T072000
+SUMMARY:🏋️ Ruck
+DESCRIPTION:Loaded walking for wilderness capacity\n\n--- FOCUS ---\nSETUP:\n• Pack: 30-40 lbs (adjust to current level)\n• Footwear: Boots you'd use in wilderness\n• Water: Bring 1L minimum\n\nEXECUTION:\n• Pace: 3-3.5 mph (conversational)\n• Terrain: Varied if possible (hills\, trails)\n• Posture: Upright\, hips under shoulders\n• Breathing: Nasal if possible\n\nDURING:\n• Use for language podcast listening\n• Notice foot/hip mechanics\n• Adjust pack if hot spots develop\n\nPOST:\n• Stretch hip flexors\n• Foam roll feet and calves\n• Note distance/time/weight for progression\n\nFOCUS: This is your primary conditioning. Build toward 10+ miles with 45 lbs.
+CATEGORIES:Training,Physical
+END:VEVENT
+BEGIN:VEVENT
+UID:38abff35-5f44-43f1-bae7-388e07946f84
+DTSTAMP:20260203T113905
+DTSTART:20260206T170000
+DTEND:20260206T173000
+SUMMARY:🇧🇷 Commute: Portuguese
+DESCRIPTION:Portuguese audio during commute\n\n--- FOCUS ---\nPODCAST OPTIONS:\n• Language Transfer Portuguese (lessons)\n• Português com Carla (intermediate+)\n• Fala Gringo (learner-focused)\n• Brazilian music (lyrics you know)\n\nYOUR ADVANTAGE:\n• French foundation makes this easier\n• Cognates are everywhere\n• Pronunciation is learnable\n\nEnjoy this one. It's the most accessible.
+CATEGORIES:Languages,Portuguese
+END:VEVENT
+BEGIN:VEVENT
+UID:357535b4-4255-4f58-9a31-810f8bd0f907
+DTSTAMP:20260203T113905
+DTSTART:20260206T193000
+DTEND:20260206T194500
+SUMMARY:🇨🇳 Mandarin Anki
+DESCRIPTION:Quick Mandarin review session\n\n--- FOCUS ---\nQUICK SESSION:\n• Clear all due Mandarin cards\n• Add 5-10 new cards if time allows\n• Focus on tone retention\n\nCARD TIPS:\n• Include pinyin with tones\n• Add audio to every card\n• Use sentence context\, not isolated words\n\nIf pile > 100 cards: pause new cards\, focus on reviews only.
+CATEGORIES:Languages,Mandarin
+END:VEVENT
+BEGIN:VEVENT
+UID:7fb5527b-52f2-48be-87c1-f81e8ed199c0
+DTSTAMP:20260203T113905
+DTSTART:20260207T063000
+DTEND:20260207T080000
+SUMMARY:🏋️ Long Ruck
+DESCRIPTION:Extended loaded effort - wilderness simulation\n\n--- FOCUS ---\nTARGET: 2-3 hours\, 40-50 lbs\n\nPREP:\n• Breakfast 2 hrs before\n• Pack water (2L)\, snacks\, layers\n• Plan route with varied terrain\n\nEXECUTION:\n• Start easy (first 20 min is warm-up)\n• Maintain steady pace throughout\n• Practice eating/drinking on the move\n• Language podcasts: 60-90 min input!\n\nCHECKPOINTS:\n• 30 min: How do feet feel?\n• 60 min: Adjust anything needed\n• 90 min: Mental check - this is training\n\nPOST:\n• Full stretch: hip flexors\, quads\, calves\n• Protein within 1 hour\n• Note total time\, weight\, terrain\n\nFOCUS: Build toward all-day capacity. This transfers directly to wilderness.
+CATEGORIES:Training,Physical
+END:VEVENT
+BEGIN:VEVENT
+UID:df0f9890-75bc-4cb9-96b4-12a2142d30f5
+DTSTAMP:20260203T113905
+DTSTART:20260207T193000
+DTEND:20260207T203000
+SUMMARY:🇨🇳 Mandarin Study
+DESCRIPTION:Active Mandarin practice session\n\n--- FOCUS ---\nSESSION STRUCTURE:\n\n1. ANKI REVIEWS (10-15 min)\n   • Clear all due cards first\n   • Be honest with difficulty ratings\n\n2. NEW MATERIAL (15-20 min) - rotate:\n   • HelloChinese lesson\, OR\n   • Du Chinese reading\, OR\n   • Character practice (Skritter/Heisig method)\n\n3. LISTENING/READING (10 min)\n   • Comprehensible input at your level\n   • Don't stress about understanding everything\n\nRESOURCES:\n• HelloChinese (beginner lessons)\n• Du Chinese (graded reading)\n• Mandarin Companion (graded readers)\n• Chinese Grammar Wiki (reference)\n\nFOCUS: Tones first. Characters come with exposure. Trust the process.
+CATEGORIES:Languages,Mandarin
+END:VEVENT
+BEGIN:VEVENT
+UID:7e630801-4867-4eab-914e-d4082e67f4fa
+DTSTAMP:20260203T113905
+DTSTART:20260207T203500
+DTEND:20260207T210500
+SUMMARY:🇷🇺 Russian Study
+DESCRIPTION:Active Russian practice session\n\n--- FOCUS ---\nSESSION STRUCTURE:\n\n1. ANKI REVIEWS (10 min)\n   • Clear all due cards\n   • Focus on case endings\n\n2. GRAMMAR FOCUS (10-15 min) - rotate:\n   • Cases: Nominative → Accusative → Genitive → Dative → Instrumental → Prepositional\n   • Verb aspect: imperfective vs perfective\n   • Verbs of motion (later)\n\n3. COMPREHENSIBLE INPUT (10 min)\n   • Comprehensible Russian (YouTube)\n   • Russian with Max\n   • Podcast at your level\n\nRESOURCES:\n• Russian Made Easy (podcast - start here)\n• Comprehensible Russian (YouTube)\n• Russian Grammar Wiki\n\nFOCUS: Cases come through exposure\, not drilling. Input > memorization.
+CATEGORIES:Languages,Russian
+END:VEVENT
+BEGIN:VEVENT
+UID:b22a8254-db5d-4ae7-ba9a-1013b679360b
+DTSTAMP:20260203T113905
+DTSTART:20260207T211000
+DTEND:20260207T213000
+SUMMARY:🇧🇷 Portuguese Practice
+DESCRIPTION:Portuguese conversation and input\n\n--- FOCUS ---\nSESSION STRUCTURE:\n\n1. LISTENING (10 min)\n   • Podcast at your level\n   • Brazilian music with lyrics\n\n2. SPEAKING PRACTICE (10 min)\n   • Shadow audio (repeat immediately after)\n   • iTalki conversation if scheduled\n   • Self-talk (narrate your actions)\n\nLEVERAGE YOUR FRENCH:\n• 75% vocabulary overlap\n• Grammar structures are similar\n• Nasal vowels you already know\n\nRESOURCES:\n• Language Transfer Portuguese (free\, excellent)\n• Speaking Brazilian (YouTube)\n• Português com Carla (podcast)\n\nFOCUS: This is your "easy" language. Use it for confidence building.
+CATEGORIES:Languages,Portuguese
+END:VEVENT
+BEGIN:VEVENT
+UID:ae2eba35-8e8c-42a6-a42a-61b4500d153e
+DTSTAMP:20260203T113905
+DTSTART:20260208T193000
+DTEND:20260208T200000
+SUMMARY:📚 Language Maintenance
+DESCRIPTION:Light review and catch-up\n\n--- FOCUS ---\nMAINTENANCE SESSION:\n\n1. ANKI (all languages): 15-20 min\n   • Clear backlogs\n   • Pause new cards if overwhelmed\n\n2. LIGHT INPUT: 10 min\n   • Music in any target language\n   • Previously watched content (re-exposure)\n\nFOR BURNOUT:\n• Skip new material\n• Passive input only (podcasts\, music)\n• No guilt about missed days\n\nFOCUS: Maintain the habit. That's what matters.
+CATEGORIES:Languages,Languages
+END:VEVENT
+BEGIN:VEVENT
+UID:880fe812-d878-4403-87ee-17efe163222f
+DTSTAMP:20260203T113905
+DTSTART:20260209T063000
+DTEND:20260209T072000
+SUMMARY:🏋️ Strength A
+DESCRIPTION:Lower body + carries focus\n\n--- FOCUS ---\nWARM-UP:\n• Joint circles\, deep squat breathing (5 min)\n\nMAIN WORK:\n1. Goblet Squat: 3x12 (tempo 3-1-1)\n2. Romanian Deadlift: 3x10\n3. Walking Lunges: 3x8 each leg\n4. Farmer Carry: 3x40m (heavy as manageable)\n5. Hip Bridge: 3x15\, 5 sec hold at top\n\nREST: 90 sec between sets\n\nCOOL-DOWN:\n• 90/90 hip stretch\, 1 min each\n• Deep breathing\n\nFOCUS: Carries are priority. Build grip and loaded capacity.
+CATEGORIES:Training,Physical
+END:VEVENT
+BEGIN:VEVENT
+UID:b0b5edf7-ca20-49e9-b95d-ade226397f6c
+DTSTAMP:20260203T113905
+DTSTART:20260209T170000
+DTEND:20260209T173000
+SUMMARY:🇷🇺 Commute: Russian Podcast
+DESCRIPTION:Russian audio input during commute\n\n--- FOCUS ---\nPODCAST OPTIONS:\n• Russian Made Easy (beginner - start here)\n• Russian Progress (intermediate\, transcripts)\n• Slow Russian (clear speech)\n• Russian with Max (all levels)\n\nLISTENING APPROACH:\n• Don't stress about understanding everything\n• Let it wash over you\n• Notice patterns recurring\n\nTHIS IS PASSIVE INPUT. Relax and absorb.
+CATEGORIES:Languages,Russian
+END:VEVENT
+BEGIN:VEVENT
+UID:9d7f3a33-8074-46ce-9429-7d1ce7b0f581
+DTSTAMP:20260203T113905
+DTSTART:20260209T193000
+DTEND:20260209T201500
+SUMMARY:🇨🇳 Mandarin Study
+DESCRIPTION:Active Mandarin practice session\n\n--- FOCUS ---\nSESSION STRUCTURE:\n\n1. ANKI REVIEWS (10-15 min)\n   • Clear all due cards first\n   • Be honest with difficulty ratings\n\n2. NEW MATERIAL (15-20 min) - rotate:\n   • HelloChinese lesson\, OR\n   • Du Chinese reading\, OR\n   • Character practice (Skritter/Heisig method)\n\n3. LISTENING/READING (10 min)\n   • Comprehensible input at your level\n   • Don't stress about understanding everything\n\nRESOURCES:\n• HelloChinese (beginner lessons)\n• Du Chinese (graded reading)\n• Mandarin Companion (graded readers)\n• Chinese Grammar Wiki (reference)\n\nFOCUS: Tones first. Characters come with exposure. Trust the process.
+CATEGORIES:Languages,Mandarin
+END:VEVENT
+BEGIN:VEVENT
+UID:3ebcc76b-7a18-4707-b9cd-d8b3e9c58d32
+DTSTAMP:20260203T113905
+DTSTART:20260210T063000
+DTEND:20260210T070500
+SUMMARY:🏋️ Conditioning
+DESCRIPTION:Work capacity and aerobic development\n\n--- FOCUS ---\nOPTIONS (choose one):\n\nA) CIRCUIT (3 rounds):\n• Squat x 10\n• Push-up x 8\n• Reverse lunge x 8 each\n• Plank 30 sec\n• Jumping jack x 20\nREST: 2 min between rounds\n\nB) RUCK (preferred):\n• Load: 25-35 lbs\n• Duration: 30-45 min\n• Pace: Conversational\n• Terrain: Hills if possible\n\nC) INTERVALS:\n• 30 sec work / 30 sec rest\n• Movements: Burpees\, mountain climbers\, squat jumps\n• Duration: 15-20 min\n\nFOCUS: Sustainable effort. Build capacity\, don't destroy yourself.
+CATEGORIES:Training,Physical
+END:VEVENT
+BEGIN:VEVENT
+UID:68bbe3b7-41fb-44a4-95f6-f66954ad692f
+DTSTAMP:20260203T113905
+DTSTART:20260210T170000
+DTEND:20260210T173000
+SUMMARY:🇧🇷 Commute: Portuguese
+DESCRIPTION:Portuguese audio during commute\n\n--- FOCUS ---\nPODCAST OPTIONS:\n• Language Transfer Portuguese (lessons)\n• Português com Carla (intermediate+)\n• Fala Gringo (learner-focused)\n• Brazilian music (lyrics you know)\n\nYOUR ADVANTAGE:\n• French foundation makes this easier\n• Cognates are everywhere\n• Pronunciation is learnable\n\nEnjoy this one. It's the most accessible.
+CATEGORIES:Languages,Portuguese
+END:VEVENT
+BEGIN:VEVENT
+UID:628fe842-2a67-4c71-93d0-7eb4df10b6fa
+DTSTAMP:20260203T113905
+DTSTART:20260210T193000
+DTEND:20260210T194500
+SUMMARY:🇨🇳 Mandarin Anki
+DESCRIPTION:Quick Mandarin review session\n\n--- FOCUS ---\nQUICK SESSION:\n• Clear all due Mandarin cards\n• Add 5-10 new cards if time allows\n• Focus on tone retention\n\nCARD TIPS:\n• Include pinyin with tones\n• Add audio to every card\n• Use sentence context\, not isolated words\n\nIf pile > 100 cards: pause new cards\, focus on reviews only.
+CATEGORIES:Languages,Mandarin
+END:VEVENT
+BEGIN:VEVENT
+UID:2efbc51d-fa48-443a-a5b8-26397b3b2af2
+DTSTAMP:20260203T113905
+DTSTART:20260211T063000
+DTEND:20260211T070000
+SUMMARY:🏋️ Movement Flow
+DESCRIPTION:Tai Chi-inspired flowing movement practice\n\n--- FOCUS ---\nWARM-UP (5 min):\n• Standing meditation - feet shoulder width\, breathe into belly\n• Joint circles: ankles\, knees\, hips\, spine\, shoulders\, neck\n\nMAIN FLOW (15-20 min):\n• Cat-Cow waves: 10 slow cycles\n• Deep squat hold: 2-3 min accumulated\n• Hip openers: 90/90 position\, 30 sec each side\n• Thoracic rotations: 8 each side\n\nCOOL-DOWN:\n• Shake out limbs\n• 5 deep breaths\n\nFOCUS: Move slowly. Breath leads movement. Quality over speed.
+CATEGORIES:Training,Physical
+END:VEVENT
+BEGIN:VEVENT
+UID:248ad3b4-5806-4875-a15c-7f47b7a1d8db
+DTSTAMP:20260203T113905
+DTSTART:20260211T170000
+DTEND:20260211T173000
+SUMMARY:🇷🇺 Commute: Russian Podcast
+DESCRIPTION:Russian audio input during commute\n\n--- FOCUS ---\nPODCAST OPTIONS:\n• Russian Made Easy (beginner - start here)\n• Russian Progress (intermediate\, transcripts)\n• Slow Russian (clear speech)\n• Russian with Max (all levels)\n\nLISTENING APPROACH:\n• Don't stress about understanding everything\n• Let it wash over you\n• Notice patterns recurring\n\nTHIS IS PASSIVE INPUT. Relax and absorb.
+CATEGORIES:Languages,Russian
+END:VEVENT
+BEGIN:VEVENT
+UID:3d107eed-41b8-44c9-abc5-2f233c67182e
+DTSTAMP:20260203T113905
+DTSTART:20260211T193000
+DTEND:20260211T201500
+SUMMARY:🇨🇳 Mandarin Study
+DESCRIPTION:Active Mandarin practice session\n\n--- FOCUS ---\nSESSION STRUCTURE:\n\n1. ANKI REVIEWS (10-15 min)\n   • Clear all due cards first\n   • Be honest with difficulty ratings\n\n2. NEW MATERIAL (15-20 min) - rotate:\n   • HelloChinese lesson\, OR\n   • Du Chinese reading\, OR\n   • Character practice (Skritter/Heisig method)\n\n3. LISTENING/READING (10 min)\n   • Comprehensible input at your level\n   • Don't stress about understanding everything\n\nRESOURCES:\n• HelloChinese (beginner lessons)\n• Du Chinese (graded reading)\n• Mandarin Companion (graded readers)\n• Chinese Grammar Wiki (reference)\n\nFOCUS: Tones first. Characters come with exposure. Trust the process.
+CATEGORIES:Languages,Mandarin
+END:VEVENT
+BEGIN:VEVENT
+UID:3b728c70-3615-46fd-9daf-1870a9ebf24c
+DTSTAMP:20260203T113905
+DTSTART:20260211T202000
+DTEND:20260211T204000
+SUMMARY:🇷🇺 Russian Study
+DESCRIPTION:Active Russian practice session\n\n--- FOCUS ---\nSESSION STRUCTURE:\n\n1. ANKI REVIEWS (10 min)\n   • Clear all due cards\n   • Focus on case endings\n\n2. GRAMMAR FOCUS (10-15 min) - rotate:\n   • Cases: Nominative → Accusative → Genitive → Dative → Instrumental → Prepositional\n   • Verb aspect: imperfective vs perfective\n   • Verbs of motion (later)\n\n3. COMPREHENSIBLE INPUT (10 min)\n   • Comprehensible Russian (YouTube)\n   • Russian with Max\n   • Podcast at your level\n\nRESOURCES:\n• Russian Made Easy (podcast - start here)\n• Comprehensible Russian (YouTube)\n• Russian Grammar Wiki\n\nFOCUS: Cases come through exposure\, not drilling. Input > memorization.
+CATEGORIES:Languages,Russian
+END:VEVENT
+END:VCALENDAR
